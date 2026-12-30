@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.duelmarket.twa",
+    "sha256_cert_fingerprints": [
+      "9A:30:03:95:A9:FE:E9:98:7B:A0:10:07:CC:39:1C:B2:9B:5D:96:8E:28:A5:6D:DC:8F:DD:38:EE:9A:F9:2B:41"
+    ]
+  }
+}]
